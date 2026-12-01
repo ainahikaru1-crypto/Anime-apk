@@ -1,0 +1,6 @@
+{
+  "name": "KAIRO ANIME INDIA",
+  "description": "India's premier coffee-toned anime editorial community, Hindi dub tracker, release calendar, voice actor showcase, and curated directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
